@@ -6,5 +6,5 @@ Alat dan bahan:<br>
 5. Kopi item<br>
 
 Langkah-langkah:
-//skip instal OS raspbian ke micro sd card
+//skip instal OS raspbian ke micro sd card<br>
 1. Baca bismillah
