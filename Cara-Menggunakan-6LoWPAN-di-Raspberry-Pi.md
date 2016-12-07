@@ -79,7 +79,7 @@ sudo ifconfig lowpan0 inet6 add fe80::1:2/64
 itu IP sama subnet masknya cuma contoh<br>
 17. Nah di device satu lagi, lakukan hal yang sama kecuali short address dan IP address yang harus dibedakan.<br>
 <br>
-18. Truc coba ping dengan:
+18. Trus coba ping dengan:
 ```
 ping6 fe80::1:2%lowpan0
 ```
