@@ -41,12 +41,24 @@ Sejak raspbian versi berapa gitu, overlay udah ga pake kata "-overlay" lagi, dan
 ./configure CFLAGS='-g -O0' --prefix=/usr --sysconfdir=/etc --libdir=/usr/lib
 ```
 <br> 
-
-8. Lanjut kang...<br>
+8.. Lanjut kang...<br>
 ```
 make
 sudo make install
 ```
 <br>
-
-9.
+9. Restart<br>
+<br>
+10. Tes dulu kebaca ga drivernya. Caranya ketik "dmesg", trus liat ada ga si mrf muncul. (Cara gampang nyarinya: "dmesg | grep mrf")<br>
+<br>
+11. Konfigurasi PAN (Personal Area Network) ID dengan:
+```
+iwpan dev wpan0 set pan_id 0xbeef
+```
+Itu contoh aja pake 0xbeef. Bisa pake berapa aja kalo ga salah asal dibawah 0xffff<br>
+<br>
+12. Kasih short address buat device ini (bedain tiap device)<br>
+```
+iwpan dev wpan0 set short_addr 0x002
+```
+itu contoh aja 0x002.
