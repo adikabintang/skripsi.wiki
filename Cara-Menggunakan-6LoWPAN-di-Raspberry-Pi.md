@@ -12,14 +12,41 @@ Langkah-langkah:
 sudo apt-get install libnl-3-dev libnl-genl-3-dev
 sudo apt-get install dh-autoreconf
 ```
-<i>sudo apt-get install dh-autoreconf<i><br>
 
 <br>
 2. Buat overlay untuk driver MRF24J40. File <a href="#">ada disini</a>.<br>
 
 <br>
 3. Compile overlay itu dengan device tree compiler (dtc)<br>
-<i>dtc -@ -O dtb -o mrf24j40.dtbo mrf24j40-overlay.dts<i></br>
+```
+dtc -@ -O dtb -o mrf24j40.dtbo mrf24j40-overlay.dts
+```
+<br>
 Sejak raspbian versi berapa gitu, overlay udah ga pake kata "-overlay" lagi, dan jadi .dtbo, bukan .dtb.<br>
 
 <br>
+4. Pindahin file mrf24j40.dtbo ke /boot/overlays<br>
+
+<br>
+5. Dapatkan program wpan-tools dari <a>https://github.com/linux-wpan/wpan-tools</a><br>
+
+<br>
+6. Kalo udah download wpan-tools, taro folder home aja, masuk ke folder itu, dan ketik:<br>
+```
+./autogen.sh
+```
+<br>
+7. setelah jalanin autogen selesai, jalanin:<br>
+```
+./configure CFLAGS='-g -O0' --prefix=/usr --sysconfdir=/etc --libdir=/usr/lib
+```
+<br> 
+
+8. Lanjut kang...<br>
+```
+make
+sudo make install
+```
+<br>
+
+9.
