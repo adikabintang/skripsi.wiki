@@ -10,8 +10,8 @@ Langkah-langkah:
 1. Install hal-hal berikut dengan command-command ini:<br>
 ```
 sudo apt-get install libnl-3-dev libnl-genl-3-dev
+sudo apt-get install dh-autoreconf
 ```
-<i>sudo apt-get install libnl-3-dev libnl-genl-3-dev<i><br>
 <i>sudo apt-get install dh-autoreconf<i><br>
 
 <br>
