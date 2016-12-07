@@ -7,6 +7,6 @@ Alat dan bahan:<br>
 
 Langkah-langkah:
 //skip instal OS raspbian ke micro sd card<br>
-1. Instal hal-hal berikut dengan command-command ini:
+1. Instal hal-hal berikut dengan command-command ini:<br>
 <i>sudo apt-get install libnl-3-dev libnl-genl-3-dev<i><br>
 <i>sudo apt-get install dh-autoreconf<i><br>
