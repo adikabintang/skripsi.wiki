@@ -61,4 +61,27 @@ Itu contoh aja pake 0xbeef. Bisa pake berapa aja kalo ga salah asal dibawah 0xff
 ```
 iwpan dev wpan0 set short_addr 0x002
 ```
-itu contoh aja 0x002.
+itu contoh aja 0x002.<br>
+<br>
+13. Eh awas itu kopi dingin itu. Seruput dulu.<br>
+<br>
+14. HIDUPKAN LINK LOWPAN *ulululululululu<br>
+15. Masukkin ini:
+```
+ip link add link wpan0 name lowpan0 type lowpan
+ip link set wpan0 up
+ip link set lowpan0 up
+```
+16. Kasih IP Adress buat si lowpan<br>
+```
+sudo ifconfig lowpan0 inet6 add fe80::1:2/64
+```
+itu IP sama subnet masknya cuma contoh<br>
+17. Nah di device satu lagi, lakukan hal yang sama kecuali short address dan IP address yang harus dibedakan.<br>
+<br>
+18. Truc coba ping dengan:
+```
+ping6 fe80::1:2%lowpan0
+```
+itu misalnya dari device lain ke device dengan IP fe80::1:2. <br>
+%lowpan0 artinya lewat si lowpan0 yang tadi kita setup.
